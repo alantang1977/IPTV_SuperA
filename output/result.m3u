@@ -187,11 +187,11 @@ http://111.43.126.240:9003/hls/87/index.m3u8&replay=1&days=7
 
 #EXTGRP:广东,
 #EXTINF:-1 group-title="广东",广州综合
+http://r.jdshipin.com/snhya&replay=1&days=7
+#EXTINF:-1 group-title="广东",广州综合
 http://php.jdshipin.com:8880/gztv.php?id=zhonghe&replay=1&days=7
 #EXTINF:-1 group-title="广东",广州新闻
 http://php.jdshipin.com:8880/gztv.php?id=xinwen&replay=1&days=7
-#EXTINF:-1 group-title="广东",广州综合
-http://r.jdshipin.com/snhya&replay=1&days=7
 #EXTINF:-1 group-title="广东",广州综合
 http://tencentplaygzrb.gztv.com/sec/zonghes.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="广东",广州新闻
@@ -316,8 +316,12 @@ https://cdn.iptv8k.top/dl/jrys.php?id=315&time=20240926215313&ip=111.229.253.40&
 http://8hb85846je10.vicp.fun:5000/bysid/82&replay=1&days=7
 
 #EXTGRP:卫视频道,
+#EXTINF:-1 group-title="卫视频道",广西卫视
+https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",三沙卫视
 http://139.196.151.191:2051/rtp/239.45.1.82:5140&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",香港卫视
+https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",东南卫视
 http://125.43.249.76:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",安徽卫视
@@ -342,8 +346,6 @@ http://119.36.148.115:59901/tsfile/live/0125_1.m3u8&replay=1&days=7
 http://220.164.192.48:50085/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",香港卫视
 http://zwebl02.cztv.com/live/channel011080P.m3u8?auth_key=2524708799-0-0-9a1229d8b9d311024ebea08c3fb1d63f&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",香港卫视
-https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",香港卫视
 http://stream.qhbtv.com/adws/sd/live.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",香港卫视
@@ -486,8 +488,6 @@ http://504099760.qicp.vip:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&aut
 http://110.53.52.63:8888/newlive/live/hls/35/live.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://221.226.215.162:352/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广西卫视
-https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",广西卫视
 http://php.jdshipin.com/TVOD/hljyd.php?id=3221226549&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",广西卫视
@@ -771,6 +771,72 @@ http://110.53.52.63:8888/newlive/live/hls/26/live.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",云南卫视
 http://221.226.215.162:352/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",北京卫视
+http://8.134.101.151/beijing&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://8.134.101.151/tianjin&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
+http://8.134.101.151/liaoning&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",湖南卫视
+http://8.134.101.151/hunan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",浙江卫视
+http://8.134.101.151/zhejiang&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",东方卫视
+http://8.134.101.151/dongfang&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://8.134.101.151/anhui&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",江苏卫视
+http://8.134.101.151/jiangsu&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",东南卫视
+http://8.134.101.151/dongnan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",山东卫视
+http://8.134.101.151/shandong&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
+http://8.134.101.151/heilongjiang&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",吉林卫视
+http://8.134.101.151/jilin&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",湖北卫视
+http://8.134.101.151/hubei&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",河北卫视
+http://8.134.101.151/hebei&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",河南卫视
+http://8.134.101.151/henan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",广东卫视
+http://8.134.101.151/guangdong&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",深圳卫视
+http://8.134.101.151/shenzhen&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://8.134.101.151/gansu&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",江西卫视
+http://8.134.101.151/jiangxi&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",四川卫视
+http://8.134.101.151/sichuan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",重庆卫视
+http://8.134.101.151/chongqing&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",贵州卫视
+http://8.134.101.151/guizhou&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",云南卫视
+http://8.134.101.151/yunnan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://8.134.101.151/hainan&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",三沙卫视
+http://8.134.101.151/sansha&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://8.134.101.151/neimenggu&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://8.134.101.151/ningxia&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://8.134.101.151/shaanxi&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://8.134.101.151/shanxi&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://8.134.101.151/guangxi&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://8.134.101.151/xizang&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://8.134.101.151/xinjiang&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://8.134.101.151/qinghai&replay=1&days=7
+#EXTINF:-1 group-title="卫视频道",北京卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",东方卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws&replay=1&days=7
@@ -816,262 +882,6 @@ http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws&replay=1&days=7
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=qhws&replay=1&days=7
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=jlws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20020&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20022&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20036&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20035&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20043&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20032&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20031&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20023&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20037&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20042&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20041&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20050&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20038&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20040&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20047&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20034&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20025&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20024&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20033&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20039&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20030&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20026&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山西卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20048&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20028&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",四川卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20029&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20044&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20054&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20027&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20045&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20046&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20049&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20021&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",三沙卫视
-http://154.219.105.170:82/iptvYS5098.php?id=20055&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://123.118.63.55:8686/rtp/239.3.1.132:8012&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://123.118.63.55:8686/rtp/239.3.1.136:8032&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://123.118.63.55:8686/rtp/239.3.1.137:8036&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://123.118.63.55:8686/rtp/239.3.1.135:8028&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://123.118.63.55:8686/rtp/239.3.1.134:8020&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://123.118.63.55:8686/rtp/239.3.1.142:8048&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://123.118.63.55:8686/rtp/239.3.1.211:8064&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://123.118.63.55:8686/rtp/239.3.1.141:1234&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://123.118.63.55:8686/rtp/239.3.1.122:8160&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://123.118.63.55:8686/rtp/239.3.1.209:8052&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://123.118.63.55:8686/rtp/239.3.1.148:8072&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://123.118.63.55:8686/rtp/239.3.1.210:8056&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://123.118.63.55:8686/rtp/239.3.1.138:8044&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://123.118.63.55:8686/rtp/239.3.1.240:8172&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://123.118.63.55:8686/rtp/239.3.1.149:8076&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://123.118.63.55:8686/rtp/239.3.1.156:8148&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://123.118.63.55:8686/rtp/239.3.1.123:8164&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://123.118.63.55:8686/rtp/239.3.1.45:8304&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://123.118.63.55:8686/rtp/239.3.1.133:8016&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://123.118.63.55:8686/rtp/239.3.1.26:8108&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",四川卫视
-http://123.118.63.55:8686/rtp/239.3.1.29:8288&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",宁夏卫视
-http://123.118.63.55:8686/rtp/239.3.1.46:8124&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山西卫视
-http://123.118.63.55:8686/rtp/239.3.1.42:8172&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://123.118.63.55:8686/rtp/239.3.1.39:8300&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",新疆卫视
-http://123.118.63.55:8686/rtp/239.3.1.48:8160&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://123.118.63.55:8686/rtp/239.3.1.27:8128&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",甘肃卫视
-http://123.118.63.55:8686/rtp/239.3.1.49:8188&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",西藏卫视
-http://123.118.63.55:8686/rtp/239.3.1.47:8164&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://123.118.63.55:8686/rtp/239.3.1.41:8140&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",青海卫视
-http://123.118.63.55:8686/rtp/239.3.1.44:8184&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://123.118.63.55:8686/rtp/239.3.1.43:8176&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",三沙卫视
-http://123.118.63.55:8686/rtp/239.3.1.155:4120&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://go.bkpcp.top/mg/bjws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://go.bkpcp.top/mg/dfws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://go.bkpcp.top/mg/zjws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://go.bkpcp.top/mg/jsws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://go.bkpcp.top/mg/hunws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://go.bkpcp.top/mg/gdws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://go.bkpcp.top/mg/szws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://go.bkpcp.top/mg/sdws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://go.bkpcp.top/mg/hnws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://go.bkpcp.top/mg/jxws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://go.bkpcp.top/mg/hubws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",海南卫视
-http://go.bkpcp.top/mg/hinws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",陕西卫视
-http://go.bkpcp.top/mg/sxws&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://222.223.41.27:8888/hls/16/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://222.223.41.27:8888/hls/31/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://222.223.41.27:8888/hls/32/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://222.223.41.27:8888/hls/42/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://222.223.41.27:8888/hls/43/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖南卫视
-http://222.223.41.27:8888/hls/27/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://222.223.41.27:8888/hls/28/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://222.223.41.27:8888/hls/29/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",山东卫视
-http://222.223.41.27:8888/hls/34/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://222.223.41.27:8888/hls/36/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",吉林卫视
-http://222.223.41.27:8888/hls/47/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",辽宁卫视
-http://222.223.41.27:8888/hls/33/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://1.31.14.70:54321/hls/15/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://222.223.41.27:8888/hls/30/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",四川卫视
-http://222.223.41.27:8888/hls/37/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://222.223.41.27:8888/hls/38/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://222.223.41.27:8888/hls/39/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://222.223.41.27:8888/hls/40/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",湖北卫视
-http://222.223.41.27:8888/hls/41/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://222.223.41.27:8888/hls/44/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://222.223.41.27:8888/hls/45/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://222.223.41.27:8888/hls/46/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",内蒙古卫视
-http://1.31.14.70:54321/hls/55/index.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-https://stream1.freetv.fun/27bde01f6e5506617bec575ba1293bfc0a149bafe1eb681562f3d956baae616a.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-https://play-qukan.cztv.com/live/1758879019692345.m3u8&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",江苏卫视
-http://111.170.156.74:3344/地方频道/js.php?id=jsws4kpro&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",云南卫视
-http://119.62.24.75:50085/tsfile/live/0018_2.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",天津卫视
-http://119.62.24.75:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",浙江卫视
-http://119.62.24.75:50085/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",安徽卫视
-http://119.62.24.75:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",北京卫视
-http://119.62.24.75:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",重庆卫视
-http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东方卫视
-http://119.62.24.75:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",东南卫视
-http://119.62.24.75:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://119.62.24.75:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广西卫视
-http://119.62.24.75:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",贵州卫视
-http://119.62.24.75:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河北卫视
-http://119.62.24.75:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",河南卫视
-http://119.62.24.75:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",黑龙江卫视
-http://119.62.24.75:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://z.b.bkpcp.top/m.php?id=gdws$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://60.209.125.254:352/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://222.173.108.238:352/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://110.53.52.63:8888/newlive/live/hls/20/live.m3u8$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://218.13.14.6:60050/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://113.57.20.158:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://59.39.89.130:60901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://113.57.111.4:1111/tsfile/live/1022_1.m3u8$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://113.57.93.165:9900/tsfile/live/0125_1.m3u8$订阅源-1920x1080&replay=1&days=7
-#EXTINF:-1 group-title="卫视频道",广东卫视
-http://113.57.93.165:9900/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源-1920x1080&replay=1&days=7
 
 #EXTINF:-1,CCTV-1
 http://39.134.61.218/PLTV/88888888/224/3221226415/index.m3u8&replay=1&days=7
@@ -1309,10 +1119,6 @@ http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=cetv1&videoTVCh
 https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CCTV-5+
 http://ku9.3n.cc/smt.php?id=cctv5plus&replay=1&days=7
-#EXTINF:-1 group-title="央视频道",CETV2
-http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=cetv2&videoTVChannel=cetv2&P2PChannelID=pd://cctv_p2p_hdcetv2&tai=cetv2&VideoName=cetv2&channelID=cetv2&replay=1&days=7
-#EXTINF:-1 group-title="央视频道",CETV1
-https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CCTV-1
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CCTV-1
@@ -1648,7 +1454,11 @@ http://120.198.95.220:9901/tsfile/live/1039_1.m3u8?key=txiptv&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CETV1
 http://3501776.xyz:35455/itv/2000000003000000061.m3u8?cdn=hnbblive&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CETV1
+https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8&replay=1&days=7
+#EXTINF:-1 group-title="央视频道",CETV1
 rtsp://115.153.254.81/PLTV/88888888/224/3221226858/63768493.smil&replay=1&days=7
+#EXTINF:-1 group-title="央视频道",CETV2
+http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=cetv2&videoTVChannel=cetv2&P2PChannelID=pd://cctv_p2p_hdcetv2&tai=cetv2&VideoName=cetv2&channelID=cetv2&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CETV2
 https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8&replay=1&days=7
 #EXTINF:-1 group-title="央视频道",CETV2
@@ -1665,8 +1475,6 @@ https://piccpndali.v.myalicdn.com/audio/cetv4_2.m3u8&replay=1&days=7
 rtsp://116.176.26.18/PLTV/88888910/224/3221225594/10000100000000060000000000270887_0.smil&replay=1&days=7
 
 #EXTGRP:广东频道,
-#EXTINF:-1 group-title="广东频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487&replay=1&days=7
 #EXTINF:-1 group-title="广东频道",广东珠江
 http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010091&replay=1&days=7
 #EXTINF:-1 group-title="广东频道",广东珠江
@@ -1743,6 +1551,8 @@ http://tp88.cn/IPTV/guangdong/gztv.php?id=zhonghe&replay=1&days=7
 https://tencentplaywebsite.gztv.com/live/zonghes.m3u8?txSecret=751b5ecd94a0d9d34c7e37e25bb8b27a&txTime=193108637cb&replay=1&days=7
 #EXTINF:-1 group-title="广东频道",广州综合
 http://v4d.xiepeiru.top:1123/iptv/gq/GuangZhouZongHe&replay=1&days=7
+#EXTINF:-1 group-title="广东频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487&replay=1&days=7
 #EXTINF:-1 group-title="广东频道",江门综合
 http://120.77.205.62:8087/rtp/239.77.0.195:5146&replay=1&days=7
 #EXTINF:-1 group-title="广东频道",江门侨乡生活
